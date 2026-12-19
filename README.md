@@ -159,11 +159,12 @@ This project implements a complete **Learning Management System (LMS)** where te
 
 ## 👥 Project Team
 
-
 * Md. Alvi Arman
 * **Md. Methun Hossain**
 * Jihadur Rahman
-* 
+* Shoaib
+
+## 👥 Supervisor 
 * Md. Shoab hossain
 
 ---
